@@ -4,8 +4,9 @@
 
 This tap builds Tcl/Tk 9.1 with the X11 backend, including Xft font rendering.
 The formula is keg-only so it can coexist with Homebrew core's Aqua Tcl/Tk.
-The former `tcl-tk --with-x11` formula has been renamed to `tcl-tk-x11`;
-X11 is now always enabled. Core's Tcl/Tk remains the choice for Aqua apps.
+The former `tcl-tk --with-x11` formula is replaced by `tcl-tk-x11`;
+X11 is now always enabled. Install the new name explicitly: no automatic
+rename is registered because `tcl-tk` also names the independent core formula. Core's Tcl/Tk remains the choice for Aqua apps.
 
 On macOS, install and start XQuartz to display windows:
 
